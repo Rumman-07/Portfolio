@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,6 +9,7 @@
   <script defer src="links.js"></script>
   <script defer src="portfolio.js"></script>
 </head>
+
 <body>
   <header>
     <a class="logo" href="#home" aria-label="Rumman home">R<span>.</span></a>
@@ -20,8 +22,11 @@
     </nav>
     <button id="theme" aria-label="Toggle light mode" aria-pressed="false">
       <svg viewBox="0 0 24 24" width="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
-        <g><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
-        <path d="M21 14A9 9 0 0 1 10 3a8 8 0 0 0 11 11Z"/>
+        <g>
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+        </g>
+        <path d="M21 14A9 9 0 0 1 10 3a8 8 0 0 0 11 11Z" />
       </svg>
     </button>
   </header>
@@ -31,7 +36,8 @@
         <div class="status">Open to internships &amp; entry-level roles</div>
         <h1>Rumman<br>Ahamed Khan<span>.</span></h1>
         <p class="degree">B.E. Computer Science Engineering <span>·</span> SJM Institute of Technology</p>
-        <p>I build interactive websites. My recent work includes a live audio visualizer and a web security internship at Future Interns.</p>
+        <p>I build interactive websites. My recent work includes a live audio visualizer and a web security internship
+          at Future Interns.</p>
         <div class="actions">
           <a class="primary" href="#projects">View my work <b aria-hidden="true">↓</b></a>
           <a class="secondary" href="#contact">Get in touch</a>
@@ -47,187 +53,203 @@
       <button id="motion">Pause animation</button>
     </div>
     <!-- RESUME -->
-      <section class="view" id="resume">
-        <div class="section-head resume-head">
-          <h2>Resume &amp; Skills</h2>
-          <a class="btn primary" href="resume.pdf" download>Download resume (PDF) ↓</a>
-        </div>
-        <div class="two-col">
-          <div class="card">
-            <h3>Experience &amp; education</h3>
-            <div class="timeline-item">
-              <div class="timeline-title">Cybersecurity Intern</div>
-              <div class="timeline-meta">Future Interns</div>
-              <div class="timeline-text">I used Burp Suite to inspect web requests and explored common vulnerabilities, including SQL injection, in OWASP Juice Shop.</div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-title">B.E. in Computer Science Engineering</div>
-              <div class="timeline-meta">SJM Institute of Technology · In progress</div>
-            </div>
+    <section class="view" id="resume">
+      <div class="section-head resume-head">
+        <h2>Resume &amp; Skills</h2>
+        <a class="btn primary" href="resume.pdf" download>Download resume (PDF) ↓</a>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <h3>Experience &amp; education</h3>
+          <div class="timeline-item">
+            <div class="timeline-title">Cybersecurity Intern</div>
+            <div class="timeline-meta">Future Interns</div>
+            <div class="timeline-text">I used Burp Suite to inspect web requests and explored common vulnerabilities,
+              including SQL injection, in OWASP Juice Shop.</div>
           </div>
-          <div class="card">
-            <h3>Technical skills</h3>
-            <dl>
-              <dt>Programming</dt>
-              <dd>C, C++, Python, JavaScript</dd>
-              <dt>Web development</dt>
-              <dd>HTML, CSS, Canvas, Web Audio API</dd>
-              <dt>Web security</dt>
-              <dd>Burp Suite, OWASP Juice Shop, basic SQL injection testing</dd>
-            </dl>
+          <div class="timeline-item">
+            <div class="timeline-title">B.E. in Computer Science Engineering</div>
+            <div class="timeline-meta">SJM Institute of Technology · In progress</div>
           </div>
         </div>
-        </section>
-      <section class="view" id="projects">
-        <div class="section-head">
-
-          <h2>Projects</h2>
-
+        <div class="card">
+          <h3>Technical skills</h3>
+          <dl>
+            <dt>Programming</dt>
+            <dd>C, C++, Python, JavaScript</dd>
+            <dt>Web development</dt>
+            <dd>HTML, CSS, Canvas, Web Audio API</dd>
+            <dt>Web security</dt>
+            <dd>Burp Suite, OWASP Juice Shop, basic SQL injection testing</dd>
+          </dl>
         </div>
+      </div>
+    </section>
+    <section class="view" id="projects">
+      <div class="section-head">
 
-        <div class="project-grid">
-          <details class="project" data-key="chatgo">
-            <summary>
-              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4h24v18H14l-7 6v-6H4Z M10 11h12m-12 5h7"/></svg>
-              <strong>ChatGO</strong>
-              <span class="category">AI interface</span>
-            </summary>
-            <div class="description">
-              <p>I built a chat interface that connects to an AI service through an API.</p>
-              <div class="project-tags"><span>JavaScript</span><span>API integration</span><span>HTML / CSS</span></div>
+        <h2>Projects</h2>
+
+      </div>
+
+      <div class="project-grid">
+        <details class="project" data-key="chatgo">
+          <summary>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M4 4h24v18H14l-7 6v-6H4Z M10 11h12m-12 5h7" />
+            </svg>
+            <strong>ChatGO</strong>
+            <span class="category">AI interface</span>
+          </summary>
+          <div class="description">
+            <p>I built a chat interface that connects to an AI service through an API.</p>
+            <div class="project-tags"><span>JavaScript</span><span>API integration</span><span>HTML / CSS</span></div>
+          </div>
+        </details>
+
+        <details class="project" data-key="game">
+          <summary>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M3 14 29 4 19 29l-5-11z M14 18 29 4" />
+            </svg>
+            <strong>Flappy Bird Game</strong>
+            <span class="category">Browser game</span>
+          </summary>
+          <div class="description">
+            <p>I experimented with gravity and jump strength in a browser game inspired by Flappy Bird.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span></div>
+          </div>
+        </details>
+
+        <details class="project" data-key="vegSim">
+          <summary>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 29V15 M16 20C6 20 3 13 3 5C12 5 16 10 16 20ZM16 15C16 6 23 3 29 3C29 12 24 15 16 15Z" />
+            </svg>
+            <strong>Vegetable Market Game</strong>
+            <span class="category">Browser game</span>
+          </summary>
+          <div class="description">
+            <p>I built an interactive vegetable-themed browser game with real-time animations, collision detection, and
+              dynamic scoring.</p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Canvas API</span>
+              <span>Game Logic</span>
             </div>
-          </details>
+          </div>
+        </details>
 
-          <details class="project" data-key="game">
-            <summary>
-              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 14 29 4 19 29l-5-11z M14 18 29 4"/></svg>
-              <strong>Flappy Bird Game</strong>
-              <span class="category">Browser game</span>
-            </summary>
-            <div class="description">
-              <p>I experimented with gravity and jump strength in a browser game inspired by Flappy Bird.</p>
-              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span></div>
-            </div>
-          </details>
+        <details class="project" data-key="security">
+          <summary>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 3 27 8v7q0 9-11 14Q5 24 5 15V8Z M11 15l4 4 6-7" />
+            </svg>
+            <strong>Web Application Security Testing</strong>
+            <span class="category">Cybersecurity</span>
+          </summary>
+          <div class="description">
+            <p>I inspected requests in Burp Suite while testing input handling in OWASP Juice Shop.</p>
+            <div class="project-tags"><span>Burp Suite</span><span>OWASP</span><span>Web Security</span></div>
+          </div>
+        </details>
 
-          <details class="project" data-key="vegSim">
-  <summary>
-    <svg viewBox="0 0 32 32" aria-hidden="true">
-      <path d="M16 29V15 M16 20C6 20 3 13 3 5C12 5 16 10 16 20ZM16 15C16 6 23 3 29 3C29 12 24 15 16 15Z"/>
-    </svg>
-    <strong>Vegetable Market Game</strong>
-    <span class="category">Browser game</span>
-  </summary>
-  <div class="description">
-    <p>I built an interactive vegetable-themed browser game with real-time animations, collision detection, and dynamic scoring.</p>
-    <div class="project-tags">
-      <span>HTML5</span>
-      <span>CSS3</span>
-      <span>JavaScript</span>
-      <span>Canvas API</span>
-      <span>Game Logic</span>
+        <details class="project" data-key="visualizer">
+          <summary>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M4 14v4m5-10v16m5-21v26m5-19v12m5-16v20m5-13v6" />
+            </svg>
+            <strong>Audio Visualizer</strong>
+            <span class="category">Creative coding</span>
+          </summary>
+          <div class="description">
+            <p>I used the Web Audio API to analyze sound and draw a live visualization on Canvas.</p>
+            <div class="project-tags"><span>JavaScript</span><span>Web Audio API</span><span>Canvas</span></div>
+          </div>
+        </details>
+
+        <details class="project" data-key="portfolio">
+          <summary>
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M3 5h26v22H3Z M3 11h26M9 17l-3 3 3 3m12-6 3 3-3 3" />
+            </svg>
+            <strong>Personal Portfolio</strong>
+            <span class="category">Web development</span>
+          </summary>
+          <div class="description">
+            <p>I built this site with a scroll-aware navigation bar, responsive layouts and a saved theme preference.
+            </p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="view" id="contact">
+      <div class="section-head">
+
+        <h2>Get in touch</h2>
+        <p>I’m open to internships, entry-level roles and collaborations in web development and cybersecurity.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Email</h3>
+          <a class="address" href="mailto:rummanahamed07@gmail.com">rummanahamed07@gmail.com</a>
+          <div class="actions">
+            <a class="primary" href="mailto:rummanahamed07@gmail.com">Write an email ↗</a>
+            <button id="copy" aria-live="polite">Copy email</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Social profiles</h3>
+          <a class="contact-link" href="https://www.linkedin.com/in/rumman-ahamed-khan-314a05360/" target="_blank"
+            rel="noopener">LinkedIn <span>↗</span></a>
+          <a class="contact-link" href="https://www.instagram.com/rumman_khan_435" target="_blank"
+            rel="noopener">Instagram <span>↗</span></a>
+          <a class="contact-link" href="https://github.com/Rumman-07" target="_blank" rel="noopener">Github
+            <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIO DATA -->
+  </main>
+  <dialog id="biodata" aria-labelledby="bio-title">
+    <form method="dialog"><button aria-label="Close profile">×</button></form>
+    <div class="section-head">
+
+      <h2 id="bio-title">Bio Data</h2>
+
     </div>
-  </div>
-</details>
 
-          <details class="project" data-key="security">
-            <summary>
-              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 8v7q0 9-11 14Q5 24 5 15V8Z M11 15l4 4 6-7"/></svg>
-              <strong>Web Application Security Testing</strong>
-              <span class="category">Cybersecurity</span>
-            </summary>
-            <div class="description">
-              <p>I inspected requests in Burp Suite while testing input handling in OWASP Juice Shop.</p>
-              <div class="project-tags"><span>Burp Suite</span><span>OWASP</span><span>Web Security</span></div>
-            </div>
-          </details>
-
-          <details class="project" data-key="visualizer">
-            <summary>
-              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14v4m5-10v16m5-21v26m5-19v12m5-16v20m5-13v6"/></svg>
-              <strong>Audio Visualizer</strong>
-              <span class="category">Creative coding</span>
-            </summary>
-            <div class="description">
-              <p>I used the Web Audio API to analyze sound and draw a live visualization on Canvas.</p>
-              <div class="project-tags"><span>JavaScript</span><span>Web Audio API</span><span>Canvas</span></div>
-            </div>
-          </details>
-
-          <details class="project" data-key="portfolio">
-            <summary>
-              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 5h26v22H3Z M3 11h26M9 17l-3 3 3 3m12-6 3 3-3 3"/></svg>
-              <strong>Personal Portfolio</strong>
-              <span class="category">Web development</span>
-            </summary>
-            <div class="description">
-              <p>I built this site with a scroll-aware navigation bar, responsive layouts and a saved theme preference.</p>
-              <div class="project-tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div>
-            </div>
-          </details>
+    <div class="bio-grid">
+      <div class="card">
+        <h3>Personal Information</h3>
+        <div class="info-list">
+          <div class="info"><label>Full Name</label><span>Rumman Ahamed Khan</span></div>
+          <div class="info"><label>Nationality</label><span>Indian</span></div>
+          <div class="info"><label>Languages</label><span>English · Hindi · Kannada</span></div>
+          <div class="info"><label>Base</label><span>Chitradurga, Karnataka</span></div>
         </div>
-      </section>
+      </div>
 
-      <!-- CONTACT -->
-      <section class="view" id="contact">
-        <div class="section-head">
-
-          <h2>Get in touch</h2>
-          <p>I’m open to internships, entry-level roles and collaborations in web development and cybersecurity.</p>
+      <div class="card">
+        <h3>Career Profile</h3>
+        <div class="info-list">
+          <div class="info"><label>Degree</label><span>B.E. Computer Science</span></div>
+          <div class="info"><label>Institute</label><span>SJM Institute of Technology</span></div>
+          <div class="info"><label>Primary Interest</label><span>Cybersecurity</span></div>
+          <div class="info"><label>Secondary Interest</label><span>Web Development</span></div>
+          <div class="info"><label>Opportunity</label><span>Internships & entry-level roles</span></div>
         </div>
-
-        <div class="contact-grid">
-          <div class="card">
-            <h3>Email</h3>
-            <a class="address" href="mailto:rummanahamed07@gmail.com">rummanahamed07@gmail.com</a>
-            <div class="actions">
-              <a class="primary" href="mailto:rummanahamed07@gmail.com">Write an email ↗</a>
-              <button id="copy" aria-live="polite">Copy email</button>
-            </div>
-          </div>
-          <div class="card">
-            <h3>Social profiles</h3>
-            <a class="contact-link" href="https://www.linkedin.com/in/rumman-ahamed-khan-314a05360/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
-            <a class="contact-link" href="https://www.instagram.com/rumman_khan_435" target="_blank" rel="noopener">Instagram <span>↗</span></a>
-            <a class="contact-link" href="https://github.com/Rumman-07" target="_blank" rel="noopener">Github <span>↗</span></a>
-          </div>
-        </div>
-      </section>
-
-      <!-- BIO DATA -->
-      </main>
-    <dialog id="biodata" aria-labelledby="bio-title">
-        <form method="dialog"><button aria-label="Close profile">×</button></form>
-        <div class="section-head">
-
-          <h2 id="bio-title">Bio Data</h2>
-
-        </div>
-
-        <div class="bio-grid">
-          <div class="card">
-            <h3>Personal Information</h3>
-            <div class="info-list">
-              <div class="info"><label>Full Name</label><span>Rumman Ahamed Khan</span></div>
-              <div class="info"><label>Nationality</label><span>Indian</span></div>
-              <div class="info"><label>Languages</label><span>English · Hindi · Kannada</span></div>
-              <div class="info"><label>Base</label><span>Chitradurga, Karnataka</span></div>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>Career Profile</h3>
-            <div class="info-list">
-              <div class="info"><label>Degree</label><span>B.E. Computer Science</span></div>
-              <div class="info"><label>Institute</label><span>SJM Institute of Technology</span></div>
-              <div class="info"><label>Primary Interest</label><span>Cybersecurity</span></div>
-              <div class="info"><label>Secondary Interest</label><span>Web Development</span></div>
-              <div class="info"><label>Opportunity</label><span>Internships & entry-level roles</span></div>
-            </div>
-          </div>
-        </div>
-      </dialog>
-    <footer>© Rumman Ahamed Khan <a href="#home">Back to top ↑</a></footer>
+      </div>
+    </div>
+  </dialog>
+  <footer>© Rumman Ahamed Khan <a href="#home">Back to top ↑</a></footer>
 </body>
-</html>
 
+</html>
